@@ -1,0 +1,104 @@
+/* ===== 전체 기본 ===== */
+body {
+  font-family: "Noto Sans KR", sans-serif;
+  background-color: #f5f7fa;
+  color: #222;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+/* ===== 헤더 ===== */
+header {
+  background: linear-gradient(90deg, #89ff13);
+  color: #007f2e;
+  padding: 25px 20px;
+  border-radius: 0 0 15px 15px;
+}
+
+header h1 {
+  font-size: 2em;
+  margin-bottom: 5px;
+}
+
+header p {
+  font-size: 1.1em;
+}
+
+/* ===== 메인: 그룹 카드 컨테이너 ===== */
+main {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+  padding: 30px 20px;
+}
+
+/* ===== 그룹 카드 ===== */
+.group-card {
+  background-color: #ffffff;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px #89ff13(0,0,0,0.15);
+  width: 230px;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  overflow: hidden;
+}
+
+.group-card:hover {
+  transform: translateY(-5px) scale(1.05);
+  box-shadow: 0 8px 20px #89ff13(0,0,0,0.2);
+}
+
+.group-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-bottom: 1px solid #ddd;
+}
+
+.group-card h3 {
+  margin: 15px 0 10px;
+}
+
+.group-card a {
+  display: block;
+  background-color: #03e55e;
+  color: #fff;
+  text-decoration: none;
+  padding: 10px 0;
+  border-radius: 0 0 15px 15px;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.group-card a:hover {
+  background-color: #89ff13;
+}
+
+/* 메인페이지 전용 배경색 */
+.main-footer {
+  background-color: #89ff13; /* 원하는 배경색 */
+   color: #007f2e;
+  padding: 20px;
+  margin-top: 40px;
+  border-radius: 15px 15px 0 0;
+  font-size: 0.9em;
+} 
+
+/* ===== 푸터 ===== */
+footer {
+  background-color: #89ff13;
+  color: #007f2e;
+  padding: 20px;
+  margin-top: 40px;
+  border-radius: 15px 15px 0 0;
+  font-size: 0.9em;
+}
+
+/* ===== 반응형 ===== */
+@media (max-width: 600px) {
+  .group-card {
+    width: 90%;
+  }
+}
